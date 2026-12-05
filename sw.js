@@ -3,7 +3,7 @@
  * 오프라인 캐싱, 백그라운드 동기화 및 고속 런타임 캐싱을 제공합니다.
  */
 
-const CACHE_NAME = 'withavis-pwa-v9.29.6';
+const CACHE_NAME = 'withavis-pwa-v9.29.7';
 
 const PRECACHE_ASSETS = [
     './',
@@ -11,10 +11,10 @@ const PRECACHE_ASSETS = [
     './api-guide.html',
     './changelog.html',
     './privacy.html',
-    './styles.css?v=9.29.6',
+    './styles.css?v=9.29.7',
     './styles.css',
     './script.js',
-    './site-nav.js?v=9.29.6',
+    './site-nav.js?v=9.29.7',
     './site-nav.js',
     './manifest.json',
     './assets/icon16.png',
@@ -30,7 +30,13 @@ const PRECACHE_ASSETS = [
     './assets/opencode.png',
     './assets/openrouter.png',
     './assets/groq.png',
-    './assets/atlas.png'
+    './assets/atlas.png',
+    './assets/promo/store-01-web-grounding-1280x800.png',
+    './assets/promo/store-02-youtube-shorts-1280x800.png',
+    './assets/promo/store-03-adaptive-layout-1280x800.png',
+    './assets/promo/store-04-domain-vault-1280x800.png',
+    './assets/promo/store-05-serverless-multi-llm-1280x800.png',
+    './assets/promo/promo-tile-440x280.png'
 ];
 
 // ── Install: 필수 정적 리소스 프리캐싱 ──

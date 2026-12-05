@@ -6,7 +6,7 @@
     'use strict';
 
     // ── 단일 버전 정의 (Single Source of Truth) ──
-    const APP_VERSION = 'v9.29.6';
+    const APP_VERSION = 'v9.29.7';
 
     // ── Google Analytics (gtag.js) 자동 초기화 ──
     const GA_MEASUREMENT_ID = 'G-PGM46FRKZF';
@@ -35,15 +35,15 @@
     const anchor = (hash) => isIndex ? `#${hash}` : `index.html#${hash}`;
 
     const navLinks = [
-        { href: anchor('features'), text: '주요 기능' },
-        { href: anchor('why'), text: '브라우징 편의성' },
-        { href: anchor('api-guide'), text: 'API Key 발급 가이드' },
-        { href: 'changelog.html', text: '업데이트 노트' },
-        { href: 'privacy.html', text: '개인정보처리방침' },
+        { href: isIndex ? '#top' : 'index.html', text: '소개', page: 'index.html' },
+        { href: anchor('features'), text: '주요 기능', hash: '#features' },
+        { href: anchor('api-guide'), text: 'API Key 가이드', page: 'api-guide.html', hash: '#api-guide' },
+        { href: 'changelog.html', text: '업데이트 노트', page: 'changelog.html' },
+        { href: 'privacy.html', text: '개인정보처리방침', page: 'privacy.html' },
     ];
 
     const WEBSTORE_URL = 'https://chromewebstore.google.com/detail/withavis/nloideoniafncdiplnodlghojenpfbjg';
-    const logoHref = isIndex ? '#' : 'index.html';
+    const logoHref = isIndex ? '#top' : 'index.html';
 
     // ── PWA 전역 상태 ──
     let deferredPrompt = null;
@@ -55,28 +55,33 @@
             (window.matchMedia && window.matchMedia('(max-width: 768px)').matches);
     };
 
-    // ── Navbar ──
+    // ── Navbar (glean-bot Floating Water Liquid Glass Header) ──
     function renderNavbar() {
         const target = document.getElementById('site-navbar');
         if (!target) return;
 
-        const linksHtml = navLinks.map(link => {
-            const isActive = (!isIndex && link.href === currentPage) ? ' class="active"' : '';
+        const linksHtml = navLinks.map((link, idx) => {
+            const activeOnSub = !isIndex && link.page === currentPage;
+            const activeOnHome = isIndex && idx === 0;
+            const isActive = (activeOnSub || activeOnHome) ? ' class="active"' : '';
             return `<a href="${link.href}"${isActive}>${link.text}</a>`;
         }).join('\n                ');
 
         target.outerHTML = `
     <header class="navbar">
         <div class="container nav-container">
-            <a href="${logoHref}" class="logo">
-                <span class="logo-icon"><img src="assets/icon48.png" alt="WithAvis Logo" class="brand-logo-img"></span>
-                <span class="logo-text">WithAvis</span>
+            <a href="${logoHref}" class="logo brand">
+                <span class="logo-icon brand-icon-wrap"><img src="assets/icon128.png" alt="WithAvis Logo" class="brand-logo-img"></span>
+                <span class="brand-title-group">
+                    <span class="brand-eyebrow">Serverless Browser AI</span>
+                    <span class="logo-text brand-name">WithAvis</span>
+                </span>
             </a>
-            <nav class="nav-links">
-                ${linksHtml}
-            </nav>
             <div class="nav-actions">
-                <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="테마 전환">
+                <nav class="nav-links" aria-label="주요 메뉴">
+                    ${linksHtml}
+                </nav>
+                <button type="button" class="theme-toggle-btn" id="themeToggleBtn" title="화면 테마 전환 (Light / Black)" aria-label="테마 전환">
                     <i class="fa-solid fa-moon theme-icon-dark"></i>
                     <i class="fa-solid fa-sun theme-icon-light"></i>
                 </button>
@@ -99,15 +104,15 @@
         <div class="container footer-container">
             <div class="footer-left">
                 <div class="logo">
-                    <span class="logo-icon"><img src="assets/icon48.png" alt="WithAvis Logo" class="brand-logo-img"></span>
+                    <span class="logo-icon brand-icon-wrap"><img src="assets/icon128.png" alt="WithAvis Logo" class="brand-logo-img"></span>
                     <span class="logo-text">WithAvis</span>
-                    <span class="version-badge footer-version-badge" id="appVersionBadge">vv9.29.6</span>
+                    <span class="version-badge footer-version-badge" id="appVersionBadge">v9.29.7</span>
                 </div>
-                <p>© 2026 WithAvis Project. All rights reserved.</p>
+                <p>© 2026 WithAvis Project. Hosted on GitHub Pages.</p>
             </div>
             <div class="footer-right">
                 ${footerLinksHtml}
-                <a href="${WEBSTORE_URL}" target="_blank"><i class="fa-brands fa-chrome"></i> Chrome 웹스토어</a>
+                <a href="${WEBSTORE_URL}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-chrome"></i> Chrome 웹스토어</a>
             </div>
         </div>
     </footer>`;

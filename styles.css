@@ -1309,7 +1309,8 @@ kbd {
 
 .footer-right {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 14px 20px;
 }
 
 .footer-right a {
@@ -3883,3 +3884,1027 @@ html[data-theme="black"] .footer {
         flex-wrap: wrap;
     }
 }
+
+/* ═══════════════════════════════════════════════════════════════════
+   WithAvis Renewal — Water Liquid Glass & Rolling Showcase UI
+   (Inspired by glean-bot Floating Stack + Hydro-Optical Glass)
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ── Navbar Brand Lockup & Pill Nav (glean-bot sync) ── */
+.brand-icon-wrap {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7);
+}
+
+html[data-theme="black"] .brand-icon-wrap {
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+.brand-icon-wrap .brand-logo-img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.brand-title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.brand-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.45px;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+
+.brand-name {
+    font-family: var(--font-outfit);
+    font-size: 16px !important;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.3px;
+}
+
+html:not([data-theme="black"]) .navbar .nav-links,
+html[data-theme="light"] .navbar .nav-links,
+html[data-theme="black"] .navbar .nav-links {
+    gap: 4px;
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    padding: 4px;
+    border-radius: var(--radius-pill);
+}
+
+html:not([data-theme="black"]) .navbar .nav-links a,
+html[data-theme="light"] .navbar .nav-links a,
+html[data-theme="black"] .navbar .nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 13px;
+    border-radius: var(--radius-pill);
+    transition: all var(--transition-quick);
+}
+
+html:not([data-theme="black"]) .navbar .nav-links a.active,
+html[data-theme="light"] .navbar .nav-links a.active {
+    background: var(--color-surface-solid);
+    color: var(--color-avis);
+    font-weight: 700;
+    box-shadow: var(--shadow-subtle);
+}
+
+html[data-theme="black"] .navbar .nav-links a.active {
+    background: rgba(255, 255, 255, 0.1);
+    color: #93c5fd;
+    font-weight: 700;
+}
+
+/* ── Main Stack Shell ── */
+.avis-main-shell {
+    padding: 26px 0 56px;
+    position: relative;
+    z-index: 1;
+}
+
+.avis-stack-container {
+    max-width: 980px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* ── Water Liquid Glass Surface Card ── */
+.avis-surface-card {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    background: var(--color-surface);
+    backdrop-filter: blur(24px) saturate(185%);
+    -webkit-backdrop-filter: blur(24px) saturate(185%);
+    border: 1px solid var(--color-border-glass);
+    border-radius: 26px;
+    padding: 34px 32px;
+    box-shadow:
+        0 18px 42px -12px rgba(15, 23, 42, 0.08),
+        0 4px 12px -2px rgba(15, 23, 42, 0.03),
+        inset 0 1.5px 2px rgba(255, 255, 255, 0.92);
+    overflow: hidden;
+}
+
+html[data-theme="black"] .avis-surface-card {
+    box-shadow:
+        0 20px 50px -14px rgba(0, 0, 0, 0.5),
+        inset 0 1px 1px rgba(255, 255, 255, 0.12);
+}
+
+/* ── Hero Card ── */
+.avis-hero-card {
+    border-radius: 32px;
+    padding: 42px 32px 34px;
+    text-align: center;
+    box-shadow:
+        0 24px 52px -12px rgba(15, 23, 42, 0.10),
+        0 6px 16px -4px rgba(2, 132, 199, 0.06),
+        inset 0 2px 3px rgba(255, 255, 255, 0.95);
+}
+
+html[data-theme="black"] .avis-hero-card {
+    box-shadow:
+        0 24px 60px -14px rgba(0, 0, 0, 0.55),
+        inset 0 1.5px 2px rgba(255, 255, 255, 0.14);
+}
+
+.avis-hero-card::before {
+    content: "";
+    position: absolute;
+    top: -90px;
+    right: -70px;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(2, 132, 199, 0.13) 0%, rgba(0, 71, 160, 0.06) 50%, transparent 72%);
+    pointer-events: none;
+}
+
+.avis-hero-card::after {
+    content: "";
+    position: absolute;
+    bottom: -100px;
+    left: -70px;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.11) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.avis-hero-badges {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+.avis-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 13px;
+    border-radius: var(--radius-pill);
+    background: var(--color-avis-soft);
+    border: 1px solid var(--color-avis-border);
+    color: var(--color-avis);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: -0.1px;
+}
+
+html[data-theme="black"] .avis-badge {
+    color: #93c5fd;
+    background: rgba(59, 130, 246, 0.16);
+    border-color: rgba(96, 165, 250, 0.36);
+}
+
+.avis-badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.22);
+}
+
+.avis-badge-neutral {
+    background: var(--color-surface-inset);
+    border-color: var(--color-border-subtle);
+    color: var(--color-text-secondary);
+}
+
+html[data-theme="black"] .avis-badge-neutral {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: var(--color-text-secondary);
+}
+
+.avis-hero-heading {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.28;
+    letter-spacing: -0.8px;
+    color: var(--color-text-primary);
+    margin: 6px 0 14px;
+    word-break: keep-all;
+    position: relative;
+    z-index: 1;
+}
+
+.avis-lead {
+    font-size: 15.5px;
+    color: var(--color-text-secondary);
+    max-width: 680px;
+    margin: 0 auto 22px;
+    line-height: 1.68;
+    word-break: keep-all;
+    position: relative;
+    z-index: 1;
+}
+
+.avis-hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 1;
+}
+
+.avis-btn-install {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 26px;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 48%, #0047a0 100%);
+    color: #ffffff !important;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none !important;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    box-shadow:
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.45),
+        0 8px 22px -4px rgba(0, 71, 160, 0.34);
+    transition: transform var(--transition-quick), box-shadow var(--transition-quick), filter var(--transition-quick);
+}
+
+.avis-btn-install:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+    box-shadow:
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.55),
+        0 12px 26px -4px rgba(0, 71, 160, 0.44);
+}
+
+.avis-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 22px;
+    border-radius: var(--radius-pill);
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    color: var(--color-text-primary);
+    font-size: 14.5px;
+    font-weight: 700;
+    text-decoration: none !important;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.75);
+    transition: transform var(--transition-quick), border-color var(--transition-quick), background var(--transition-quick);
+}
+
+.avis-btn-secondary:hover {
+    transform: translateY(-2px);
+    background: var(--color-surface-hover);
+    border-color: var(--color-avis-border);
+    color: var(--color-avis);
+}
+
+html[data-theme="black"] .avis-btn-secondary {
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="black"] .avis-btn-secondary:hover {
+    color: #93c5fd;
+}
+
+/* ── Engine Chips Ribbon ── */
+.avis-engine-ribbon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 1;
+}
+
+.engine-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: var(--radius-pill);
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    font-size: 12px;
+    font-weight: 650;
+    color: var(--color-text-secondary);
+}
+
+.engine-chip img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+    border-radius: 3px;
+}
+
+/* ── Topic Tabs + Rolling Screenshot Carousel (glean-bot pattern) ── */
+.carousel-topic-tabs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.carousel-topic-btn {
+    padding: 7px 14px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--color-border-subtle);
+    background: var(--color-surface-inset);
+    color: var(--color-text-secondary);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-quick);
+}
+
+.carousel-topic-btn:hover {
+    color: var(--color-text-primary);
+    background: var(--color-surface-hover);
+    border-color: var(--color-avis-border);
+}
+
+.carousel-topic-btn.active {
+    background: linear-gradient(135deg, #0284c7 0%, #0047a0 100%);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+}
+
+html[data-theme="black"] .carousel-topic-btn.active {
+    background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+    color: #ffffff;
+}
+
+.screenshot-wrapper {
+    margin: 6px 0 2px;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.screenshot-carousel {
+    outline: none;
+    width: 100%;
+    max-width: 100%;
+}
+
+.screenshot-carousel:focus-visible .screenshot-viewport {
+    outline: 2px solid var(--color-avis);
+    outline-offset: 3px;
+}
+
+.screenshot-viewport {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid var(--color-border-glass);
+    box-shadow:
+        0 18px 42px -10px rgba(15, 23, 42, 0.14),
+        0 4px 12px rgba(2, 132, 199, 0.06);
+    aspect-ratio: 16 / 10;
+    background: var(--color-surface-inset);
+}
+
+.screenshot-track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+}
+
+.screenshot-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+}
+
+.screenshot-slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    cursor: zoom-in;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border-glass);
+    background: var(--color-surface-floating);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    color: var(--color-text-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+    transition: background var(--transition-quick), border-color var(--transition-quick), color var(--transition-quick), transform var(--transition-quick);
+}
+
+.carousel-btn.prev {
+    left: 14px;
+}
+
+.carousel-btn.next {
+    right: 14px;
+}
+
+.carousel-btn:hover {
+    background: var(--color-surface-solid);
+    border-color: var(--color-avis-border);
+    color: var(--color-avis);
+    transform: translateY(-50%) scale(1.07);
+}
+
+.carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.carousel-dots {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.carousel-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: var(--color-text-muted);
+    opacity: 0.35;
+    cursor: pointer;
+    transition: width var(--transition-quick), background var(--transition-quick), opacity var(--transition-quick);
+}
+
+.carousel-dot:hover {
+    opacity: 0.7;
+}
+
+.carousel-dot.active {
+    width: 24px;
+    background: #0284c7;
+    opacity: 1;
+}
+
+.carousel-counter {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-text-muted);
+    font-variant-numeric: tabular-nums;
+    min-width: 36px;
+    text-align: left;
+}
+
+.screenshot-caption {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    text-align: center;
+    margin-top: 8px;
+    min-height: 22px;
+    word-break: keep-all;
+}
+
+/* ── Section Headings, Feature Grid, Compare, Quick Start, Links ── */
+.avis-section-h2 {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+    margin: 30px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--color-divider);
+    color: var(--color-text-primary);
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.avis-section-h2 i {
+    color: #0284c7;
+    font-size: 17px;
+}
+
+.avis-surface-card > .avis-section-h2:first-child {
+    margin-top: 0;
+}
+
+.avis-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 30px;
+}
+
+.avis-feature-item {
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 18px;
+    padding: 20px 22px;
+    transition: transform var(--transition-quick), border-color var(--transition-quick), background var(--transition-quick), box-shadow var(--transition-quick);
+}
+
+.avis-feature-item:hover {
+    background: var(--color-surface-hover);
+    border-color: var(--color-avis-border);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-subtle);
+}
+
+.avis-feat-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: var(--color-surface-solid);
+    border: 1px solid var(--color-border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    color: #0284c7;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow-subtle);
+}
+
+html[data-theme="black"] .avis-feat-icon {
+    background: rgba(56, 189, 248, 0.12);
+    border-color: rgba(56, 189, 248, 0.25);
+    color: #38bdf8;
+}
+
+.avis-feature-item h3 {
+    margin: 0 0 7px;
+    font-size: 15.5px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+}
+
+.avis-feature-item p {
+    font-size: 13.8px;
+    color: var(--color-text-secondary);
+    line-height: 1.62;
+    margin: 0;
+    word-break: keep-all;
+}
+
+/* ── Before / After Comparison ── */
+.avis-compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 14px 0 30px;
+}
+
+.avis-compare-box {
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 18px;
+    padding: 20px 22px;
+}
+
+.avis-compare-box.after {
+    border-color: var(--color-avis-border);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+html[data-theme="black"] .avis-compare-box.after {
+    box-shadow: inset 0 1px 1px rgba(56, 189, 248, 0.14);
+}
+
+.avis-compare-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 11px;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.avis-compare-badge.bad {
+    background: rgba(239, 68, 68, 0.1);
+    color: #dc2626;
+}
+
+html[data-theme="black"] .avis-compare-badge.bad {
+    color: #fca5a5;
+}
+
+.avis-compare-badge.good {
+    background: rgba(2, 132, 199, 0.12);
+    color: #0284c7;
+}
+
+html[data-theme="black"] .avis-compare-badge.good {
+    color: #38bdf8;
+}
+
+.avis-compare-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.avis-compare-box li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 13.8px;
+    color: var(--color-text-secondary);
+    line-height: 1.55;
+    word-break: keep-all;
+}
+
+.avis-compare-box li::before {
+    content: "•";
+    position: absolute;
+    left: 2px;
+    color: var(--color-text-muted);
+    font-weight: 800;
+}
+
+.avis-compare-box.after li::before {
+    content: "✓";
+    left: 0;
+    color: #0284c7;
+}
+
+/* ── Quick Start Steps ── */
+.avis-steps-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-top: 14px;
+}
+
+.avis-step-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    padding: 17px 20px;
+    border-radius: 16px;
+}
+
+.avis-step-num {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+    color: #ffffff;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 13px;
+    flex-shrink: 0;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 3px 10px rgba(2, 132, 199, 0.25);
+}
+
+.avis-step-body strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin-bottom: 3px;
+}
+
+.avis-step-body p {
+    font-size: 13.8px;
+    color: var(--color-text-secondary);
+    margin: 0;
+    line-height: 1.58;
+    word-break: keep-all;
+}
+
+/* ── Meta Notice & Links Grid ── */
+.avis-meta-box {
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    border-left: 4px solid #0284c7;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 14px 0 22px;
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    line-height: 1.65;
+}
+
+.avis-meta-box strong {
+    color: var(--color-text-primary);
+}
+
+.avis-meta-box code {
+    font-size: 12.5px;
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: var(--color-surface-solid);
+    border: 1px solid var(--color-border-subtle);
+    color: var(--color-avis);
+}
+
+html[data-theme="black"] .avis-meta-box code {
+    color: #93c5fd;
+}
+
+.avis-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.avis-link-card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-decoration: none !important;
+    background: var(--color-surface-inset);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 16px;
+    padding: 17px 20px;
+    transition: all var(--transition-quick);
+}
+
+.avis-link-card:hover {
+    background: var(--color-surface-hover);
+    border-color: var(--color-avis-border);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-subtle);
+}
+
+.avis-link-card .title {
+    font-weight: 800;
+    color: var(--color-text-primary);
+    font-size: 14.8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.avis-link-card .title::after {
+    content: "→";
+    font-size: 14px;
+    color: #0284c7;
+    transition: transform var(--transition-quick);
+}
+
+.avis-link-card:hover .title::after {
+    transform: translateX(3px);
+}
+
+.avis-link-card .desc {
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+/* ── Compact Maker Tabs inside Renewal Stack Card ── */
+.avis-surface-card .maker-tabs {
+    margin: 18px 0 22px;
+}
+
+html[data-theme="black"] .avis-surface-card .maker-tab-btn {
+    background: var(--color-surface-inset);
+    border-color: var(--color-border-subtle);
+}
+
+html[data-theme="black"] .avis-surface-card .maker-tab-btn.active {
+    background: rgba(56, 189, 248, 0.14);
+    border-color: rgba(56, 189, 248, 0.45);
+}
+
+html[data-theme="black"] .avis-surface-card .maker-tab-btn .tab-name,
+html[data-theme="black"] .avis-surface-card .overview-info h3,
+html[data-theme="black"] .avis-surface-card .step-title {
+    color: var(--color-text-primary);
+}
+
+html[data-theme="black"] .avis-surface-card .maker-overview,
+html[data-theme="black"] .avis-surface-card .step-card,
+html[data-theme="black"] .avis-surface-card .spec-box {
+    background: var(--color-surface-inset);
+    border-color: var(--color-border-subtle);
+}
+
+html[data-theme="black"] .avis-surface-card .overview-info p,
+html[data-theme="black"] .avis-surface-card .step-desc {
+    color: var(--color-text-secondary);
+}
+
+html[data-theme="black"] .avis-surface-card .btn-portal {
+    background: rgba(56, 189, 248, 0.16);
+    border-color: rgba(56, 189, 248, 0.36);
+    color: #e0f2fe !important;
+}
+
+/* ── Lightbox Modal for Full 1280x800 View ── */
+.avis-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 28px;
+    background: rgba(15, 23, 42, 0.78);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.avis-lightbox.open {
+    display: flex;
+}
+
+.avis-lightbox-img {
+    max-width: min(1280px, 94vw);
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.55);
+}
+
+.avis-lightbox-caption {
+    color: #f1f5f9;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    max-width: 760px;
+}
+
+.avis-lightbox-close {
+    position: fixed;
+    top: 20px;
+    right: 24px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avis-lightbox-close:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ── Responsive for Renewal Stack ── */
+#features,
+#why,
+#api-guide {
+    scroll-margin-top: 96px;
+}
+
+@media (max-width: 768px) {
+    html,
+    body {
+        overflow-x: clip;
+    }
+
+    .container {
+        padding: 0 12px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .maker-tabs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    html:not([data-theme="black"]) .navbar,
+    html[data-theme="light"] .navbar,
+    html[data-theme="black"] .navbar {
+        width: calc(100% - 24px);
+    }
+
+    html:not([data-theme="black"]) .navbar .nav-container,
+    html[data-theme="light"] .navbar .nav-container,
+    html[data-theme="black"] .navbar .nav-container {
+        padding: 10px 14px;
+        height: auto;
+        min-height: 58px;
+    }
+
+    .spec-box {
+        overflow-x: auto;
+        max-width: 100%;
+    }
+
+    html:not([data-theme="black"]) .navbar .nav-actions,
+    html[data-theme="light"] .navbar .nav-actions,
+    html[data-theme="black"] .navbar .nav-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    html:not([data-theme="black"]) .navbar .nav-links,
+    html[data-theme="light"] .navbar .nav-links,
+    html[data-theme="black"] .navbar .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        flex: 1;
+        min-width: 0;
+    }
+
+    html:not([data-theme="black"]) .navbar .nav-links a,
+    html[data-theme="light"] .navbar .nav-links a,
+    html[data-theme="black"] .navbar .nav-links a {
+        font-size: 12px;
+        padding: 5px 9px;
+    }
+
+    .avis-surface-card,
+    .avis-hero-card {
+        padding: 24px 16px;
+        border-radius: 22px;
+    }
+
+    .avis-hero-heading {
+        font-size: 25px;
+    }
+
+    .avis-feature-grid,
+    .avis-compare-grid,
+    .avis-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 12px;
+    }
+
+    .carousel-btn.prev { left: 8px; }
+    .carousel-btn.next { right: 8px; }
+
+    .carousel-topic-tabs {
+        gap: 6px;
+    }
+
+    .carousel-topic-btn {
+        font-size: 11.5px;
+        padding: 6px 10px;
+    }
+}
+
