@@ -6,7 +6,7 @@
     'use strict';
 
     // ── 단일 버전 정의 (Single Source of Truth) ──
-    const APP_VERSION = 'v9.29.7';
+    const APP_VERSION = 'v9.29.8';
 
     // ── Google Analytics (gtag.js) 자동 초기화 ──
     const GA_MEASUREMENT_ID = 'G-PGM46FRKZF';
@@ -106,7 +106,7 @@
                 <div class="logo">
                     <span class="logo-icon brand-icon-wrap"><img src="assets/icon128.png" alt="WithAvis Logo" class="brand-logo-img"></span>
                     <span class="logo-text">WithAvis</span>
-                    <span class="version-badge footer-version-badge" id="appVersionBadge">v9.29.7</span>
+                    <span class="version-badge footer-version-badge" id="appVersionBadge">vv9.29.8</span>
                 </div>
                 <p>© 2026 WithAvis Project. Hosted on GitHub Pages.</p>
             </div>
