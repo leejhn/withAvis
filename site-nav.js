@@ -103,18 +103,11 @@
     <footer class="footer">
         <div class="container footer-container">
             <div class="footer-left">
-                <div class="logo">
-                    <span class="logo-icon brand-icon-wrap"><img src="assets/icon128.png" alt="WithAvis Logo" class="brand-logo-img"></span>
-                    <span class="logo-text">WithAvis</span>
-                    <span class="version-badge footer-version-badge" id="appVersionBadge">vv9.29.8</span>
-                </div>
                 <p>⚡ Armada Workspace 2026</p>
             </div>
             <div class="footer-right">
                 <a href="https://leejhn.github.io/withAvis/">WithAvis</a>
                 <a href="https://leejhn.github.io/glean-bot/">네줍기</a>
-                ${footerLinksHtml}
-                <a href="${WEBSTORE_URL}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-chrome"></i> Chrome 웹스토어</a>
             </div>
         </div>
     </footer>`;
