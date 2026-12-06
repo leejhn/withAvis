@@ -108,7 +108,7 @@
                     <span class="logo-text">WithAvis</span>
                     <span class="version-badge footer-version-badge" id="appVersionBadge">vv9.29.8</span>
                 </div>
-                <p>© 2026 WithAvis Project. Hosted on GitHub Pages.</p>
+                <p>© 2026 WithAvis Project.</p>
             </div>
             <div class="footer-right">
                 ${footerLinksHtml}
