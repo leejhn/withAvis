@@ -1276,6 +1276,9 @@ kbd {
 /* ── 푸터 ── */
 .footer {
     padding: 36px 0;
+    width: calc(100% - 48px);
+    max-width: 1152px;
+    margin: 0 auto;
     border-top: 1px solid rgba(255, 255, 255, 0.07);
     background: #0a0b0e;
 }
