@@ -3,7 +3,7 @@
  * 오프라인 캐싱, 백그라운드 동기화 및 고속 런타임 캐싱을 제공합니다.
  */
 
-const CACHE_NAME = 'withavis-pwa-v9.29.8-r3';
+const CACHE_NAME = 'withavis-pwa-v9.29.8-r4';
 
 const PRECACHE_ASSETS = [
     './',
