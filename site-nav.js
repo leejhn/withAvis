@@ -90,27 +90,23 @@
     </header>`;
     }
 
-    // ── Footer ──
+    // ── Footer (Shared Standard: https://leejhn.github.io/shared-footer.js) ──
     function renderFooter() {
-        const target = document.getElementById('site-footer');
+        const target = document.getElementById('site-footer') || document.getElementById('armada-footer');
         if (!target) return;
 
-        const footerLinksHtml = navLinks.map(link =>
-            `<a href="${link.href}">${link.text}</a>`
-        ).join('\n                ');
-
-        target.outerHTML = `
-    <footer class="footer">
-        <div class="container footer-container">
-            <div class="footer-left">
-                <p>⚡ Armada Workspace 2026</p>
-            </div>
-            <div class="footer-right">
-                <a href="https://leejhn.github.io/withAvis/">WithAvis</a>
-                <a href="https://leejhn.github.io/glean-bot/">네줍기</a>
-            </div>
-        </div>
-    </footer>`;
+        target.outerHTML = '<footer id="armada-footer"></footer>';
+        if (window.ArmadaFooter && typeof window.ArmadaFooter.render === 'function') {
+            window.ArmadaFooter.render();
+            return;
+        }
+        if (!document.getElementById('armada-shared-footer-script')) {
+            const script = document.createElement('script');
+            script.id = 'armada-shared-footer-script';
+            script.src = 'https://leejhn.github.io/shared-footer.js?v=20261206';
+            script.defer = true;
+            document.head.appendChild(script);
+        }
     }
 
     // ── PWA UI Elements (모바일 배너, iOS 모달, 토스트) ──
