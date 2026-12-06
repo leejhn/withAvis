@@ -3983,7 +3983,7 @@ html[data-theme="black"] .navbar .nav-links a.active {
 }
 
 .avis-stack-container {
-    max-width: 980px;
+    max-width: 1152px;
     width: 100%;
     display: flex;
     flex-direction: column;
